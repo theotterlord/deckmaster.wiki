@@ -1,1 +1,1 @@
-[User Documentation](https://theotterlord.github.io/deckmaster) | [Downloads](https://github.com/TheOtterlord/deckmaster/downloads/latest) | [Discord](https://discord.gg/5R7Zt9yqBr)
+[User Documentation](https://theotterlord.github.io/deckmaster) | [Downloads](https://github.com/TheOtterlord/deckmaster/releases/latest) | [Discord](https://discord.gg/5R7Zt9yqBr)
